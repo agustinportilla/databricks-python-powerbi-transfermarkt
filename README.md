@@ -71,8 +71,8 @@ Key analytical dimensions include:
 
 The project incorporates scheduled execution to keep the data and analytical reports up to date.
 
-- Databricks Jobs: Scheduled execution of the data extraction and processing workflows.
-- Power BI Scheduled Refresh: Automated refresh of the semantic model to reflect the latest available data.
+- Databricks Jobs: Scheduled execution of the data extraction and processing workflows (every Thursday at 10 AM)
+- Power BI Scheduled Refresh: Automated refresh of the semantic model to reflect the latest available data (every Thursday at 11:30)
 
 Historical snapshots can also be accumulated over time, enabling future analysis of market value trends and changes in player distribution.
 
